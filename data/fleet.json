@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:52:11.151Z",
+  "generatedAt": "2026-11-29T11:19:17.437Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -251,8 +251,8 @@
       "cog": 209,
       "heading": 212,
       "maxSog": 17.7,
-      "destination": "USNTD               ",
-      "eta": "9-21 12:00",
+      "destination": "GBBRS               ",
+      "eta": "11-28 18:30",
       "timestamp": "2026-10-12 18:26:25.927735601 +0000 UTC"
     },
     {
