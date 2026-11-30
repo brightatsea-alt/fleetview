@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:53:31.098Z",
+  "generatedAt": "2026-11-30T23:52:44.395Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -216,14 +216,14 @@
     {
       "mmsi": 538005452,
       "name": "Morning Post",
-      "lat": 44.62079000000001,
-      "lon": -63.512325000000004,
-      "sog": 0.1,
-      "cog": 6,
-      "heading": 311,
+      "lat": 40.66718,
+      "lon": -74.07050833333332,
+      "sog": 0,
+      "cog": 124,
+      "heading": 299,
       "destination": "CAHAL               ",
       "eta": "11-24 14:45",
-      "timestamp": "2026-11-25 02:54:04.772942519 +0000 UTC",
+      "timestamp": "2026-11-30 23:52:17.689374835 +0000 UTC",
       "imo": 9669029,
       "maxSog": 18.4
     },
