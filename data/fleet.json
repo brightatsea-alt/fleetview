@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:52:44.395Z",
+  "generatedAt": "2026-12-01T13:21:46.383Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -245,15 +245,15 @@
       "mmsi": 538005617,
       "name": "Morning Pride",
       "imo": 9681431,
-      "lat": 51.28544,
-      "lon": -4.3468,
-      "sog": 18.9,
-      "cog": 264,
-      "heading": 263,
+      "lat": 50.460384999999995,
+      "lon": 0.864575,
+      "sog": 9.4,
+      "cog": 83,
+      "heading": 90,
       "maxSog": 18.9,
       "destination": "GBBRS               ",
       "eta": "11-28 18:30",
-      "timestamp": "2026-11-30 01:45:02.21108385 +0000 UTC"
+      "timestamp": "2026-12-01 13:20:05.672348911 +0000 UTC"
     },
     {
       "mmsi": 636018238,
