@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:04:13.200Z",
+  "generatedAt": "2026-12-06T14:59:00.322Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -133,15 +133,15 @@
       "mmsi": 441722000,
       "name": "Asian Emperor",
       "imo": 9176632,
-      "lat": 39.580886666666665,
-      "lon": -75.55686833333333,
-      "sog": 15.3,
-      "cog": 154.5,
-      "heading": 156,
+      "lat": 33.798610000000004,
+      "lon": 136.60559666666668,
+      "sog": 16.4,
+      "cog": 45.4,
+      "heading": 44,
       "maxSog": 17.8,
       "destination": "USPHL>PACTB         ",
       "eta": "8-6 07:00",
-      "timestamp": "2026-07-29 23:56:17.542050584 +0000 UTC"
+      "timestamp": "2026-12-06 14:57:37.483979122 +0000 UTC"
     },
     {
       "mmsi": 441947000,
@@ -245,15 +245,15 @@
       "mmsi": 538005617,
       "name": "Morning Pride",
       "imo": 9681431,
-      "lat": 54.44844666666667,
-      "lon": 6.918843333333333,
-      "sog": 1.3,
-      "cog": 107.6,
-      "heading": 143,
+      "lat": 54.481435000000005,
+      "lon": 6.97357,
+      "sog": 0.8,
+      "cog": 149,
+      "heading": 70,
       "maxSog": 18.9,
       "destination": "BEZEE               ",
       "eta": "12-1 21:30",
-      "timestamp": "2026-12-05 17:39:29.797330834 +0000 UTC"
+      "timestamp": "2026-12-06 14:57:04.588457956 +0000 UTC"
     },
     {
       "mmsi": 636018238,
@@ -265,8 +265,8 @@
       "cog": 21.9,
       "heading": 52,
       "maxSog": 17.4,
-      "destination": "CNSHG > SGSIN-PEBGA ",
-      "eta": "11-17 07:00",
+      "destination": "LKHBA > GBNCL       ",
+      "eta": "12-23 08:00",
       "timestamp": "2026-11-18 01:27:25.589886326 +0000 UTC"
     }
   ]
