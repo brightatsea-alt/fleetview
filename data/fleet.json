@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:32:02.822Z",
+  "generatedAt": "2026-12-08T03:56:52.738Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -245,15 +245,15 @@
       "mmsi": 538005617,
       "name": "Morning Pride",
       "imo": 9681431,
-      "lat": 54.467933333333335,
-      "lon": 6.8504716666666665,
-      "sog": 1,
-      "cog": 175.2,
-      "heading": 238,
+      "lat": 53.575129999999994,
+      "lon": 8.53811,
+      "sog": 0.1,
+      "cog": 317.6,
+      "heading": 150,
       "maxSog": 18.9,
       "destination": "BEZEE               ",
       "eta": "12-1 21:30",
-      "timestamp": "2026-12-07 03:55:54.143070217 +0000 UTC"
+      "timestamp": "2026-12-08 03:56:19.97618747 +0000 UTC"
     },
     {
       "mmsi": 636018238,
