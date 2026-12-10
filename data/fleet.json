@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:58:22.145Z",
+  "generatedAt": "2026-12-10T20:31:37.941Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -251,8 +251,8 @@
       "cog": 317.6,
       "heading": 150,
       "maxSog": 18.9,
-      "destination": "BEZEE               ",
-      "eta": "12-1 21:30",
+      "destination": "DEBRV               ",
+      "eta": "12-8 01:00",
       "timestamp": "2026-12-08 03:56:19.97618747 +0000 UTC"
     },
     {
