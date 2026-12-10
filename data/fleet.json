@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:01:23.117Z",
+  "generatedAt": "2026-12-10T04:58:22.145Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -7,15 +7,15 @@
       "mmsi": 311000685,
       "name": "Morning Carol",
       "imo": 9336086,
-      "lat": -35.083615,
-      "lon": 19.36507,
-      "sog": 16.5,
-      "cog": 278.5,
-      "heading": 276,
+      "lat": -20.76709333333333,
+      "lon": -39.29139833333333,
+      "sog": 13.9,
+      "cog": 290.7,
+      "heading": 291,
       "maxSog": 18.5,
       "destination": "US SSI              ",
       "eta": "10-9 07:00",
-      "timestamp": "2026-12-02 12:06:52.997079237 +0000 UTC"
+      "timestamp": "2026-12-10 04:57:04.4314056 +0000 UTC"
     },
     {
       "mmsi": 351446000,
