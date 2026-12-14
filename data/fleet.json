@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:21:32.187Z",
+  "generatedAt": "2026-12-14T00:24:25.758Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -245,15 +245,15 @@
       "mmsi": 538005617,
       "name": "Morning Pride",
       "imo": 9681431,
-      "lat": 53.575608333333335,
-      "lon": 8.552848333333333,
-      "sog": 0,
-      "cog": 344.7,
-      "heading": 243,
+      "lat": 53.928425,
+      "lon": 7.008711666666667,
+      "sog": 10.4,
+      "cog": 259,
+      "heading": 259,
       "maxSog": 18.9,
       "destination": "DEBRV               ",
       "eta": "12-8 01:00",
-      "timestamp": "2026-12-11 10:46:34.478758815 +0000 UTC"
+      "timestamp": "2026-12-14 00:23:30.135563156 +0000 UTC"
     },
     {
       "mmsi": 636018238,
