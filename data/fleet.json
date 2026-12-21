@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:04:36.699Z",
+  "generatedAt": "2026-12-21T01:46:50.311Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -91,15 +91,15 @@
       "mmsi": 440114000,
       "name": "Asian Empire",
       "imo": 9176606,
-      "lat": -33.31094,
-      "lon": -71.86752166666666,
-      "sog": 2.3,
-      "cog": 63.6,
-      "heading": 275,
+      "lat": -33.598373333333335,
+      "lon": -71.95478333333334,
+      "sog": 1.6,
+      "cog": 359.6,
+      "heading": 278,
       "maxSog": 14,
       "destination": null,
       "eta": null,
-      "timestamp": "2026-12-20 22:03:36.954138143 +0000 UTC"
+      "timestamp": "2026-12-21 01:46:07.005885697 +0000 UTC"
     },
     {
       "mmsi": 440253000,
