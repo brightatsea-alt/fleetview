@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:48:07.890Z",
+  "generatedAt": "2026-12-23T01:56:16.162Z",
   "source": "aisstream.io",
   "count": 19,
   "vessels": [
@@ -216,14 +216,14 @@
     {
       "mmsi": 538005452,
       "name": "Morning Post",
-      "lat": 9.656816666666666,
-      "lon": -80.00971833333332,
-      "sog": 4.7,
-      "cog": 68,
-      "heading": 59,
+      "lat": 9.752651666666667,
+      "lon": -80.18657499999999,
+      "sog": 1.3,
+      "cog": 255,
+      "heading": 130,
       "destination": "PACTB",
       "eta": "- 00:00",
-      "timestamp": "2026-12-22 01:08:01.500704591 +0000 UTC",
+      "timestamp": "2026-12-23 01:54:30.982588587 +0000 UTC",
       "imo": 9669029,
       "maxSog": 18.4
     },
